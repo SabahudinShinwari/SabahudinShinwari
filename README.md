@@ -52,6 +52,42 @@ I enjoy building practical software solutions and turning ideas into functional,
 
 ## 🚀 Featured Projects
 
+
+### 🏋️ AIU Gym Membership Management System
+
+A full-stack web application developed to digitize and simplify the university gym membership registration and approval process.
+
+🎯 **Purpose:**
+
+To provide students with an online platform to apply for gym membership, submit payment receipts, track application progress, and access digital membership cards.
+
+🛠️ **Technologies:**
+
+Python • Django • PostgreSQL • HTML5 • CSS3 • JavaScript • Neon • Vercel
+
+✨ **Key Features:**
+
+- 👤 Student registration, authentication, and role-based access control
+- 📝 Online gym membership applications
+- 💳 Monthly RM10 demonstration payment workflow
+- 📄 Private payment receipt upload and resubmission
+- 🏦 Finance verification and Student Affairs approval
+- 📊 Application and payment status tracking
+- 🎫 Digital gym membership card with QR verification
+- 📥 Downloadable membership card in PDF format
+- 🌙 Responsive light and dark mode interface
+- 🤖 Rule-based Gym Assistant for frequently asked questions
+
+**Repository:** [View on GitHub](https://github.com/SabahudinShinwari/AIU-Gym-Membership-System)
+
+**Live Demo:** [Launch AIU Gym Membership System](https://aiu-gym-membership-system.vercel.app/)
+
+<sub>Note: Independent educational demonstration, not an official university service. Use fictional information only.</sub>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=4&animation=twinkling" width="100%" />
+</p>
+
 ### 🛡️ QRShield AI — Secure QR Encryption & Phishing Detection
 
 A full-stack cybersecurity application for password-protected QR code encryption, QR scanning and decryption, and machine-learning-based phishing URL analysis.
