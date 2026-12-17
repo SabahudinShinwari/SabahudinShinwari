@@ -145,7 +145,6 @@ A full-stack personal portfolio website with a private dashboard for updating co
 
 **🚀 Live Demo:** [Visit My Portfolio](https://sabahudin-shinwari.vercel.app)
 
-<sub>Note: Developed with AI assistance (Claude).</sub>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C853,100:2979FF&height=4" width="100%" />
