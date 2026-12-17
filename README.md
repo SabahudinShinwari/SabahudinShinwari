@@ -109,6 +109,33 @@ A full-stack cybersecurity application for password-protected QR code encryption
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=4&animation=twinkling" width="100%" />
 </p>
+### 🌐 Personal Portfolio Website with No-Code Dashboard
+
+A full-stack personal portfolio website with a private dashboard for updating content without code and a live K-Means clustering demo.
+
+**🎯 Purpose:**  
+To present my projects, research, experience, and certificates in one place, and keep them up to date easily.
+
+**🛠️ Technologies:**  
+Next.js • React • TypeScript • Tailwind CSS • Zod • Vercel Blob • Vercel
+
+**✨ Key Features:**
+- 📊 Live K-Means demo with elbow chart and silhouette score
+- 🧩 No-code dashboard to add, edit, hide, and reorder content
+- 🔐 Password-protected admin access
+- 🖼️ Image and PDF uploads
+- 👀 Preview before publishing
+- 🕒 Version history with restore
+- 🔎 Search-ready pages with a sitemap
+- 🌙 Responsive light and dark mode interface
+
+**Repository:** [View on GitHub](https://github.com/SabahudinShinwari/portfolio)
+
+**Live Demo:** [Visit My Portfolio](https://sabahudin-shinwari.vercel.app)
+
+**First Version:** [HTML, CSS and JavaScript portfolio](https://github.com/SabahudinShinwari/Project1_Responsive_Website)
+
+
 
 ### 📚 Library Management System
 
