@@ -256,6 +256,6 @@ I actively use GitHub to build projects, practice programming, and document my l
 I'm always open to connecting, collaborating on projects, and discussing opportunities in data science, AI, and software development.
 
 - 🌐 **Portfolio:** [sabahudin-shinwari.vercel.app](https://sabahudin-shinwari.vercel.app)
-- 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/sabahudin-shinwari-a84587305/)
+- 💼 **LinkedIn:** [Connect with me on LinkedIn]https://www.linkedin.com/in/sabahudinshinwari
 - 📧 **Email:** [sabahudinshinwari@gmail.com](mailto:sabahudinshinwari@gmail.com)
 - 💻 **GitHub:** [SabahudinShinwari](https://github.com/SabahudinShinwari)
